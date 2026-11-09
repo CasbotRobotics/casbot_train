@@ -22,7 +22,7 @@
 ssh -X nvidia@172.16.0.10
 sudo su 
 sudo dpkg -i casbot-motion_2.2.37_arm64.deb
-sudo dpkg -i rlcontrollerxxx
+sudo dpkg -i casbot-rl-controller-0.0.0-arm64
 ```
 
 机器人端启动：
