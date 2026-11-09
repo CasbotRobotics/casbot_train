@@ -30,11 +30,11 @@ sudo apt-get update
 sudo apt-get install -y git curl build-essential libgl1 libegl1 libglfw3 libosmesa6
 ```
 
-## 2. 从公司 GitLab 拉取代码
+## 2. 从GitHub 拉取代码
 
 ```bash
-git clone "$CASBOT_REPO_URL" casbot02_mjlab
-cd casbot02_mjlab
+git clone https://github.com/CasbotRobotics/casbot_train.git
+cd casbot_train
 ```
 
 后续命令均在这个项目根目录执行。`ls` 应能看到 `pyproject.toml`、`uv.lock`、`train.sh`、`play.sh` 和 `scripts/`。
@@ -151,7 +151,7 @@ logs/rsl_rl/casbot02_loco_teacher/<时间戳>_casbot02_loco_teacher/
 新开一个终端，进入同一项目目录：
 
 ```bash
-cd ~/Desktop/casbot02_mjlab
+cd ~/Desktop/casbot_train
 uv run --no-sync tensorboard --logdir logs/rsl_rl/casbot02_loco_teacher --port 6006
 ```
 
